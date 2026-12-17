@@ -1,0 +1,451 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f6f1;
+    color: #252923;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #deded5;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #73766d;
+}
+
+.logo {
+    color: #252923;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: 110px auto 130px;
+    text-align: center;
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #777d6c;
+}
+
+h1 {
+    max-width: 800px;
+    margin: 25px auto;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.08;
+    font-weight: normal;
+    letter-spacing: -2px;
+}
+
+.intro-text {
+    max-width: 620px;
+    margin: 25px auto;
+    color: #62665e;
+    font-size: 18px;
+}
+
+.intro-question {
+    margin-top: 30px;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.intro-art {
+    max-width: 700px;
+    margin: 55px auto 20px;
+}
+
+.intro-art svg,
+.illustration svg,
+.pathway-art svg,
+.compare-art svg,
+.brain-art svg {
+    width: 100%;
+    height: auto;
+}
+
+.read-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #596b4c;
+    text-decoration: none;
+    border-bottom: 1px solid #596b4c;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.chapter {
+    padding: 90px 0;
+    border-top: 1px solid #deded5;
+    scroll-margin-top: 30px;
+}
+
+.chapter-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.chapter-number {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #9a7453;
+}
+
+h2 {
+    max-width: 750px;
+    margin-bottom: 25px;
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.12;
+    font-weight: normal;
+    letter-spacing: -1.5px;
+}
+
+.chapter-intro {
+    max-width: 690px;
+    font-size: 18px;
+    color: #62665e;
+}
+
+.illustration,
+.pathway-art,
+.brain-art {
+    max-width: 760px;
+    margin: 55px auto;
+    padding: 25px;
+    background: #efeee7;
+}
+
+.drawing-line {
+    fill: none;
+    stroke: #343c34;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.thin-line {
+    fill: none;
+    stroke: #65715e;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.organ {
+    fill: #d8d9c8;
+    stroke: #596b4c;
+    stroke-width: 3;
+}
+
+.air-line {
+    fill: none;
+    stroke: #4c91a0;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-dasharray: 9 7;
+}
+
+.bone-line {
+    fill: none;
+    stroke: #bd8054;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-dasharray: 3 7;
+}
+
+.sound-line {
+    fill: none;
+    stroke: #bd8054;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+.light-wave {
+    opacity: 0.6;
+}
+
+.label-line {
+    fill: none;
+    stroke: #92978b;
+    stroke-width: 1.5;
+}
+
+.svg-label {
+    fill: #343c34;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.svg-small {
+    fill: #888d80;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.dot {
+    fill: #bd8054;
+}
+
+.detail-circle {
+    fill: #e6c9ae;
+    stroke: #bd8054;
+    stroke-width: 2;
+}
+
+.detail-line {
+    fill: none;
+    stroke: #8b583b;
+    stroke-width: 2;
+}
+
+.explanation {
+    max-width: 690px;
+    margin: 55px auto 0;
+}
+
+.explanation h3,
+.reflection h3 {
+    margin: 30px 0 8px;
+    font-size: 23px;
+    font-weight: normal;
+}
+
+.explanation p,
+.chapter > p:not(.chapter-intro):not(.small-note),
+.reflection p {
+    color: #62665e;
+    font-size: 16px;
+}
+
+.small-note {
+    max-width: 690px;
+    margin: 35px auto 0;
+    padding-left: 18px;
+    border-left: 2px solid #bd8054;
+    color: #777d6c;
+    font-size: 14px;
+}
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    max-width: 850px;
+    margin: 45px auto;
+}
+
+.path-label {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.air-text {
+    color: #4c91a0;
+}
+
+.bone-text {
+    color: #bd8054;
+}
+
+.two-columns h3 {
+    margin: 12px 0;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.two-columns p {
+    color: #62665e;
+}
+
+.compare-art {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 55px 0;
+}
+
+.compare-side {
+    padding: 25px;
+    background: #efeee7;
+}
+
+.compare-label {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #777d6c;
+}
+
+.compare-side p:last-child {
+    color: #62665e;
+    font-size: 14px;
+}
+
+.head-shape {
+    fill: #e3e0d3;
+    stroke: #343c34;
+    stroke-width: 3;
+}
+
+.device-shape {
+    fill: #deded5;
+    stroke: #343c34;
+    stroke-width: 3;
+}
+
+.key-thought {
+    max-width: 700px;
+    margin: 40px auto;
+    font-size: 27px;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.brain-shape {
+    fill: #e4d6c5;
+    stroke: #795e4b;
+    stroke-width: 3;
+}
+
+.experiment-box {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #efeee7;
+    text-align: center;
+}
+
+.sentence {
+    margin: 25px 0;
+    font-size: 25px;
+    font-style: italic;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    background: #596b4c;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #405139;
+}
+
+.record-status {
+    margin-top: 15px;
+    color: #777d6c;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+audio {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.reflection {
+    max-width: 700px;
+    margin: auto;
+}
+
+.ending {
+    padding: 100px 0;
+    border-top: 1px solid #deded5;
+    text-align: center;
+}
+
+.ending h2 {
+    margin: 25px auto;
+}
+
+.ending > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: auto;
+    color: #62665e;
+}
+
+footer {
+    padding: 25px;
+    border-top: 1px solid #deded5;
+    text-align: center;
+    color: #888d80;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+}
+
+@media (max-width: 650px) {
+    main {
+        padding: 0 22px;
+    }
+
+    .top {
+        padding: 18px 22px;
+    }
+
+    .top span {
+        display: none;
+    }
+
+    .intro {
+        margin: 75px auto 90px;
+    }
+
+    .chapter {
+        padding: 65px 0;
+    }
+
+    .two-columns,
+    .compare-art {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .illustration,
+    .pathway-art,
+    .brain-art {
+        padding: 10px;
+        margin: 35px auto;
+    }
+
+    .experiment-box {
+        padding: 25px 18px;
+    }
+
+    .sentence {
+        font-size: 21px;
+    }
+}
